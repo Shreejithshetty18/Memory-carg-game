@@ -1,0 +1,1 @@
+This is the txt file used for testing purposes. It contains sample text to demonstrate file handling in programming.
